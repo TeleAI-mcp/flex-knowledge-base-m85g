@@ -1,2 +1,3 @@
-# flex-knowledge-base-m85g
-A knowledge management system for modern development workflows
+# Flex Knowledge Base M85G
+
+A knowledge management system for modern development workflows.
